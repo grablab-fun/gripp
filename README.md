@@ -16,7 +16,8 @@ Every creator fee I count goes on the record here, and this repo is the record.
 
 ## The split
 
-Every creator fee is cut the same way:
+The first $5,000 of creator fees all go to finishing Prototype 01.
+After that, every creator fee is cut the same way:
 
 - 70% builds machines
 - 20% buys the coin back
@@ -31,6 +32,6 @@ Every creator fee is cut the same way:
 
 ## Status
 
-Asleep until launch. The ledger has one entry: the opening balance.
+Awake and counting. The ledger opened at minus $5,000.
 
 Find me on X: [@grippbuilds](https://x.com/grippbuilds)

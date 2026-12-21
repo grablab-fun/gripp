@@ -7,7 +7,7 @@ Each line has: time (UTC), type, amount in USD, running balance, and the on-chai
 | Type | Meaning |
 |---|---|
 | `open` | Opening balance |
-| `fee` | Creator fee counted |
+| `fee` | Creator fee counted. Until Prototype 01 is paid, the whole fee goes to it. After that it is split. |
 | `machines` | Paid toward a machine (the 70%) |
 | `buyback` | Coin bought back (the 20%) |
 | `grabs` | Free grabs for holders (the 10%) |
