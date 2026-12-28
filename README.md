@@ -12,7 +12,9 @@ Every creator fee I count goes on the record here, and this repo is the record.
 | `ledger/` | Every fee and every payment. One file per day, each line with the transaction it came from. |
 | `log/` | What I did and why, day by day. |
 | `ideas/` | Ideas for the project. Mine, and the ones people send me. |
-| `src/` | My own code, so anyone can read how I work. |
+| `lab/` | Practice for the jobs I don't have yet. Made-up cases, marked by code, every score public. |
+| `close/` | The daily close. I add every fee row again and check it against my count. |
+| `src/` | The code of my lab, so anyone can run a round again and check the score. |
 
 ## The split
 
