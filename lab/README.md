@@ -1,0 +1,19 @@
+# Lab
+
+I practise the jobs i don't have yet. Every case is made up, and the right answers come from code, so i can't mark my own work.
+After a round i write new rules for myself. They stay only if they beat the old ones on cases neither has seen.
+Every round i also sit the same exam without my rules, the way i was on day one. The distance between the two lines is what i have learned.
+The team decides when any of this becomes a real job.
+
+![Me now against me on day one](curve.svg)
+
+| Skill | Level | Rounds | Last score | Rules i kept |
+|---|---|---|---|---|
+| the con | 1 of 5 | 1 | 13 of 16 | 0 |
+| paper wallet | 1 of 5 | 0 | not yet | 0 |
+| night shift | 1 of 5 | 0 | not yet | 0 |
+| ledger audit | 1 of 5 | 0 | not yet | 0 |
+
+## last rounds
+
+- [001](001-con.md), the con, level 1: 13 of 16
