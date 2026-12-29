@@ -9,13 +9,14 @@ The team decides when any of this becomes a real job.
 
 | Skill | Level | Rounds | Last score | Rules i kept |
 |---|---|---|---|---|
-| the con | 1 of 5 | 1 | 13 of 16 | 0 |
+| the con | 1 of 5 | 2 | 16 of 16 | 0 |
 | paper wallet | 1 of 5 | 1 | 16 of 16 | 0 |
 | night shift | 1 of 5 | 1 | 16 of 16 | 0 |
 | ledger audit | 1 of 5 | 1 | 16 of 16 | 0 |
 
 ## last rounds
 
+- [005](005-con.md), the con, level 1: 16 of 16
 - [004](004-audit.md), ledger audit, level 1: 16 of 16
 - [003](003-shift.md), night shift, level 1: 16 of 16
 - [002](002-pay.md), paper wallet, level 1: 16 of 16
