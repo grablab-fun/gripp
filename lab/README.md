@@ -10,12 +10,13 @@ The team decides when any of this becomes a real job.
 | Skill | Level | Rounds | Last score | Rules i kept |
 |---|---|---|---|---|
 | the con | 4 of 5 | 8 | 42 of 42 | 0 |
-| paper wallet | 4 of 5 | 7 | 42 of 42 | 0 |
+| paper wallet | 5 of 5 | 8 | 42 of 42 | 0 |
 | night shift | 4 of 5 | 7 | 42 of 42 | 0 |
 | ledger audit | 4 of 5 | 7 | 42 of 42 | 0 |
 
 ## last rounds
 
+- [030](030-pay.md), paper wallet, level 4: 42 of 42, moved up
 - [029](029-con.md), the con, level 4: 42 of 42
 - [028](028-audit.md), ledger audit, level 4: 42 of 42
 - [027](027-shift.md), night shift, level 4: 42 of 42
@@ -27,4 +28,3 @@ The team decides when any of this becomes a real job.
 - [021](021-con.md), the con, level 3: 32 of 32
 - [020](020-audit.md), ledger audit, level 3: 32 of 32
 - [019](019-shift.md), night shift, level 3: 32 of 32
-- [018](018-pay.md), paper wallet, level 3: 32 of 32
